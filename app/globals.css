@@ -35,7 +35,7 @@
 
   /* Announcement marquee: the track holds two copies of the message
      run, so translating -50% loops seamlessly. */
-  --animate-marquee: marquee 34s linear infinite;
+  --animate-marquee: marquee 44s linear infinite;
   @keyframes marquee {
     to {
       transform: translateX(-50%);
