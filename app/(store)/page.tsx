@@ -67,7 +67,8 @@ export default async function HomePage() {
       >
         <SectionHead
           title="Shop by Weave"
-          action={{ href: "/shop", label: "All categories" }}
+          note="From airy muslin to everyday handloom cotton"
+          action={{ href: "/shop", label: "Shop all" }}
         />
         <CategoryGrid categories={categories} />
       </section>

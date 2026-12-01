@@ -6,12 +6,6 @@ import { useState, useTransition } from "react";
 import { deleteCategory, saveCategory } from "@/app/admin/settings/actions";
 import type { Category } from "@/lib/types";
 
-const SIZES = [
-  { value: "", label: "Standard tile" },
-  { value: "lg", label: "Large (2×2)" },
-  { value: "full", label: "Full width row" },
-];
-
 const field =
   "mt-1.5 w-full rounded-joba border border-line bg-white px-3.5 py-2 text-[14px] outline-none focus:border-hibiscus";
 const label = "block text-[12.5px] font-semibold text-ink-soft";
@@ -183,21 +177,7 @@ function CategoryRow({
             />
           </label>
 
-          <div className="grid gap-3 sm:grid-cols-3">
-            <label>
-              <span className={label}>Homepage tile</span>
-              <select
-                name="size"
-                defaultValue={category?.size ?? ""}
-                className={field}
-              >
-                {SIZES.map((s) => (
-                  <option key={s.value} value={s.value}>
-                    {s.label}
-                  </option>
-                ))}
-              </select>
-            </label>
+          <div className="grid gap-3 sm:grid-cols-2">
             <label>
               <span className={label}>
                 Crop <span className="font-normal">(x y)</span>

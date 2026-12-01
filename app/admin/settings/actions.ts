@@ -51,7 +51,6 @@ export async function saveCategory(formData: FormData): Promise<ActionResult> {
   const slug = String(formData.get("slug") ?? "")
     .trim()
     .toLowerCase();
-  const size = String(formData.get("size") ?? "");
 
   if (!name) return { ok: false, error: "Category name is required." };
   if (!/^[a-z0-9-]+$/.test(slug)) {
@@ -60,15 +59,11 @@ export async function saveCategory(formData: FormData): Promise<ActionResult> {
       error: "Slug may contain only lowercase letters, numbers and hyphens.",
     };
   }
-  if (!["", "lg", "full"].includes(size)) {
-    return { ok: false, error: "Unknown tile size." };
-  }
 
   const row: Record<string, unknown> = {
     name,
     slug,
     description: String(formData.get("description") ?? "").trim(),
-    size,
     // Crop position — unreachable from the legacy admin entirely.
     image_position: String(formData.get("imagePosition") ?? "50% 50%").trim(),
     sort_order: Number(formData.get("sortOrder")) || 0,
