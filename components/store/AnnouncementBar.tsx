@@ -11,7 +11,7 @@ export function AnnouncementBar({ threshold }: { threshold: number }) {
   const messages = [
     `Free delivery across Bangladesh on orders over ${taka(threshold)}`,
     "New in — Bonolota Tangail muslin",
-    "Handwoven in Narayanganj since 1994",
+    "Every piece crafted with care",
   ];
 
   // Each half of the track repeats the messages twice so a single half
