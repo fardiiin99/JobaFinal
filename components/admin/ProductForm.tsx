@@ -213,7 +213,14 @@ export function ProductForm({
 
       <div className="grid gap-4 sm:grid-cols-2">
         <label>
-          <span className={label}>Product name</span>
+          <span className={label}>
+            Product name
+            {product?.sku && (
+              <span className="ml-2 font-mono font-normal text-ink-soft">
+                {product.sku}
+              </span>
+            )}
+          </span>
           <input
             name="name"
             required

@@ -169,7 +169,7 @@ export default async function ProductPage({ params }: { params: Params }) {
             <li>Blouse piece included · loom ID on the label</li>
           </ul>
 
-          {product.specs.length > 0 && (
+          {(product.specs.length > 0 || product.sku) && (
             <dl className="mt-8 divide-y divide-line border-t border-line">
               {product.specs.map(([key, value]) => (
                 <div key={key} className="flex gap-6 py-3 text-[14px]">
@@ -177,6 +177,14 @@ export default async function ProductPage({ params }: { params: Params }) {
                   <dd>{value}</dd>
                 </div>
               ))}
+              {/* Several sarees share a name across colours; the SKU is
+                  what a customer quotes on Messenger to get the right one. */}
+              {product.sku && (
+                <div className="flex gap-6 py-3 text-[14px]">
+                  <dt className="w-32 shrink-0 text-ink-soft">SKU</dt>
+                  <dd className="font-mono">{product.sku}</dd>
+                </div>
+              )}
             </dl>
           )}
         </div>

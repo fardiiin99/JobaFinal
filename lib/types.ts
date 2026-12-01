@@ -54,6 +54,8 @@ export interface Product {
   tag: "NEW" | "SALE" | null;
   active: boolean;
   sortOrder: number;
+  /** J-0001 style. Assigned by the database on insert, never edited. */
+  sku: string;
 }
 
 export interface HeroSlide {

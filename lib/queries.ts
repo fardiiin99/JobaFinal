@@ -16,7 +16,7 @@ import type {
 const PRODUCT_COLUMNS = `
   id, slug, name, category_id, price, compare_at_price, image_url,
   image_position, gallery_positions, gallery_urls, blurb, specs, rating, review_count,
-  sold_count, stock, tag, active, sort_order,
+  sold_count, stock, tag, active, sort_order, sku,
   categories!inner ( name, slug )
 `;
 
@@ -48,6 +48,7 @@ function toProduct(row: RawProduct): Product {
     tag: (row.tag as Product["tag"]) ?? null,
     active: Boolean(row.active),
     sortOrder: num(row.sort_order),
+    sku: (row.sku as string) ?? "",
   };
 }
 

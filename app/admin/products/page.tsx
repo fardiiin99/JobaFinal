@@ -23,6 +23,7 @@ export default async function AdminProductsPage({
     ? all.filter(
         (p) =>
           p.name.toLowerCase().includes(query) ||
+          p.sku.toLowerCase().includes(query) ||
           p.categoryName.toLowerCase().includes(query),
       )
     : all;
@@ -119,6 +120,8 @@ export default async function AdminProductsPage({
                       <span>
                         <strong className="block">{p.name}</strong>
                         <span className="text-[12.5px] text-ink-soft">
+                          {p.sku && <span className="font-mono">{p.sku}</span>}
+                          {p.sku && " · "}
                           {p.categoryName}
                         </span>
                       </span>
