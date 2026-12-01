@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s — House of Joba",
   },
   description:
-    "Handwoven sarees from Narayanganj since 1994. Indigo dabu, Chanderi, mul cotton and Kota Doria, made by hand and sold direct.",
+    "Sarees in muslin, silk and handloom cotton, with appliqué, kaarchupi and printed designs. Started in 2022 by Samiya Rahim, every piece crafted with care.",
   openGraph: {
     type: "website",
     siteName: "House of Joba",

@@ -7,7 +7,7 @@ import { getStoreCategories, getProducts } from "@/lib/queries";
 export const metadata: Metadata = {
   title: "Shop All",
   description:
-    "Every handwoven saree we carry — indigo dabu, Chanderi, mul cotton, Kota Doria, Bagru print and hand block cotton.",
+    "Every saree we carry — semi muslin, Kota silk, Balaka silk, silk cotton and handloom cotton.",
   alternates: { canonical: "/shop" },
 };
 

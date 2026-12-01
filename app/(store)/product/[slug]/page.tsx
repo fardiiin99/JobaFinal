@@ -166,7 +166,7 @@ export default async function ProductPage({ params }: { params: Params }) {
           <ul className="mt-8 space-y-2 border-t border-line pt-6 text-[14px] text-ink-soft">
             <li>Free delivery over the store threshold · ships in 2–4 days</li>
             <li>7-day easy exchange · free first re-fall &amp; pico</li>
-            <li>Blouse piece included · loom ID on the label</li>
+            <li>Blouse piece included · crafted with care</li>
           </ul>
 
           {(product.specs.length > 0 || product.sku) && (

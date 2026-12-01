@@ -6,7 +6,7 @@ import { getNewArrivals } from "@/lib/queries";
 export const metadata: Metadata = {
   title: "New Arrivals",
   description:
-    "The latest handwoven sarees off the loom — fresh indigo dabu, Chanderi, mul cotton and Kota Doria.",
+    "The latest sarees at House of Joba — new muslin, silk and handloom cotton designs.",
   alternates: { canonical: "/new-arrivals" },
 };
 

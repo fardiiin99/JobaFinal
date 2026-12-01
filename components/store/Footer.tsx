@@ -14,8 +14,8 @@ const HELP_LINKS = [
 ];
 
 const ABOUT_LINKS = [
-  { href: "/our-story#weavers", label: "Our weavers" },
-  { href: "/our-story#sustainability", label: "Sustainability" },
+  { href: "/our-story#founder", label: "Our founder" },
+  { href: "/our-story#care", label: "Crafted with care" },
   { href: "/stores", label: "Stores" },
   { href: "/contact", label: "Contact" },
 ];
@@ -63,7 +63,7 @@ export function Footer({ categories }: { categories: Category[] }) {
             className="mb-3.5 h-[46px] w-auto brightness-0 invert"
           />
           <p className="max-w-xs text-[14px] leading-relaxed text-white/70">
-            Handwoven sarees from Bangladesh. Narayanganj · Dhaka · Tangail.
+            Sarees from Bangladesh, every piece crafted with care. Since 2022.
           </p>
         </div>
 

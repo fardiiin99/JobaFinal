@@ -6,7 +6,7 @@ import { getSettings } from "@/lib/queries";
 export const metadata: Metadata = {
   title: "Stores",
   description:
-    "House of Joba weaves in Narayanganj and sells direct — where to find us.",
+    "House of Joba sells direct, online — where to find us.",
   alternates: { canonical: "/stores" },
 };
 
@@ -16,13 +16,13 @@ export default async function StoresPage() {
   return (
     <LegalPage
       title="Stores"
-      intro="We sell direct rather than through a retail floor, which is how the weaver keeps more of the price."
+      intro="We sell direct, online, rather than through a retail floor."
     >
       <section>
         <h2>Workshop</h2>
         <p>
-          Narayanganj, Bangladesh. This is where pieces are finished, checked
-          and packed — not a shop, but visitors are welcome by arrangement.
+          Bangladesh. This is where pieces are checked and packed — not a
+          shop, but visitors are welcome by arrangement.
           Email{" "}
           <a
             href={`mailto:${settings.contactEmail}`}
@@ -31,14 +31,6 @@ export default async function StoresPage() {
             {settings.contactEmail}
           </a>{" "}
           a day or two ahead.
-        </p>
-      </section>
-
-      <section>
-        <h2>Looms</h2>
-        <p>
-          The weavers we buy from work across Narayanganj, Dhaka and Tangail.
-          Every saree carries a loom ID tying it to the person who made it.
         </p>
       </section>
 

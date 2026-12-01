@@ -6,7 +6,7 @@ import { getSettings } from "@/lib/queries";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Reach House of Joba about an order, a weave, or wholesale — Narayanganj, Bangladesh.",
+    "Reach House of Joba about an order, a weave, or wholesale.",
   alternates: { canonical: "/contact" },
 };
 
@@ -35,9 +35,7 @@ export default async function ContactPage() {
         <p>
           {settings.storeName}
           <br />
-          Narayanganj, Bangladesh
-          <br />
-          Weaving across Narayanganj, Dhaka and Tangail since 1994.
+          Bangladesh
         </p>
       </section>
 

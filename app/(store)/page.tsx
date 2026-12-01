@@ -58,7 +58,7 @@ export default async function HomePage() {
 
       {/* The legacy homepage had no <h1> at all — it opened at <h2>. */}
       <h1 className="sr-only">
-        House of Joba — handwoven sarees from Narayanganj
+        House of Joba — sarees crafted with care
       </h1>
 
       <section

@@ -6,7 +6,7 @@ import { getSaleProducts } from "@/lib/queries";
 export const metadata: Metadata = {
   title: "Sale",
   description:
-    "Handwoven sarees currently reduced — same looms, same weavers, lower price.",
+    "Handwoven sarees currently reduced — same care, lower price.",
   alternates: { canonical: "/sale" },
 };
 
